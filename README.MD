@@ -1,13 +1,10 @@
 # Inductive Bias Analysis of Deep Learning Architectures for Seismic Phase Picking
 
-[![Python](https://img.shields.io/badge/Python-3.10%2B-blue)](https://www.python.org/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.x-orange)](https://pytorch.org/)
 [![SeisBench](https://img.shields.io/badge/SeisBench-latest-green)](https://github.com/seisbench/seisbench)
 [![Platform](https://img.shields.io/badge/Platform-Kaggle%20%7C%20Colab-lightgrey)](https://www.kaggle.com/)
 
 A systematic empirical study comparing the inductive biases of six deep learning architectures for automated seismic P- and S-wave arrival picking. The codebase covers end-to-end training, scaling law analysis, 5-fold cross-validation, and rigorous statistical testing (Wilcoxon signed-rank + bootstrap confidence intervals).
-
-> Originally developed as a Google Colab notebook and adapted for Kaggle GPU environments.
 
 ---
 
